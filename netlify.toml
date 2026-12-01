@@ -1,0 +1,5 @@
+# Static site: no build step. Netlify publishes the greenvillenatives-site folder as-is.
+[build]
+  base    = "greenvillenatives-site"
+  publish = "."
+  command = ""
